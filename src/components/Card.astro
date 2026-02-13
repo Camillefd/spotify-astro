@@ -1,0 +1,30 @@
+---
+import EBagde from "./EBagde.astro"
+const { title , subtitle, img, shape, explicit } = Astro.props;
+---
+    <section class="grid">
+<div class="cards">
+<img class={shape} src={img} alt="">
+<h3> {title} </h3>
+<p> {explicit && <EBagde/>}
+    {subtitle} 
+</p>
+</div>
+</section>
+
+<style>
+    p {
+  color: #1db954;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.round{
+    border-radius: 999px;
+}
+
+img {
+    width: 17.5rem;
+}
+</style>
+
+

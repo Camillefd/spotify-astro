@@ -1,5 +1,7 @@
 ---
-
+import "../styles/global.css"
+import Card from "../components/Card.astro"
+import Header from "../components/Header.astro"
 ---
 
 <html lang="en">
@@ -11,7 +13,46 @@
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
 	</head>
+	
 	<body>
-		<h1>Astro</h1>
+
+<Header/>
+<section class="section">
+	<header>
+	<h2>Albums</h2>
+	<a href="https://slides.com/d/M4VYYf0/live#/19"> See all</a>
+	</header>
+	<main>
+		<div class="grid">
+<Card title="Miley"
+subtitle="Sang" img="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"/>
+<Card title="Miley 2" subtitle="Sang 2" img="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill" explicit/>
+<Card title="Miley 3" subtitle="Sang 3" img="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"/>
+<Card title="Miley 4" subtitle="Sang 4" img="https://via.assets.so/album.png?id=4&q=95&w=360&h=360&fit=fill"/>
+</div>
+</main>
+</section>
+
+<section class="section">
+	<header>
+	<h2>Sange</h2>
+	<a href="https://slides.com/d/M4VYYf0/live#/19"> See all</a>
+	</header>
+	<main>
+	<div class="grid">
+<Card title="Miley 5"
+subtitle="Sang 5" img="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill" shape="round"/>
+<Card title="Miley 6" subtitle="Sang 6" img="https://via.assets.so/album.png?id=6&q=95&w=360&h=360&fit=fill" shape="round"/>
+<Card title="Miley 7" subtitle="Sang 7" img="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill" shape="round"/>
+<Card title="Miley 8" subtitle="Sang 8" img="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill" shape="round"/>
+</div>
+</main>
+</section>
+
+
+		
 	</body>
+	<footer>
+		<h2>Bunden af siden</h2>
+	</footer>
 </html>
